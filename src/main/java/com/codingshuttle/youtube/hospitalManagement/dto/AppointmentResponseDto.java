@@ -11,4 +11,5 @@ public class AppointmentResponseDto {
     private String reason;
     private DoctorResponseDto doctor;
 //    private PatientResponseDto patient;
+    // going for spring security
 }
